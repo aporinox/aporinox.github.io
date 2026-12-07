@@ -13,12 +13,13 @@ Three repositories work together:
 | `aporinox/astrolabe-content` | private | Posts, pages and settings |
 | `aporinox/aporinox.github.io` (this one) | public | Deploy workflow and comments |
 
-Running **Deploy to GitHub Pages** from the Actions tab:
+The **Deploy to GitHub Pages** workflow:
 
 1. checks out the code and the content side by side,
 2. builds the site with Astro,
-3. publishes the result to GitHub Pages.
+3. publishes the result to GitHub Pages and deletes the build artifact.
 
+Deploys are started from the private content repository, which also deletes the run records here afterwards.
 The content repository is read with a read-only deploy key. Nothing is committed here when the site is deployed.
 
 ## Comments
