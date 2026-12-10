@@ -11,16 +11,16 @@ Three repositories work together:
 |---|---|---|
 | [`aporinox/astrolabe`](https://github.com/aporinox/astrolabe) | public | Site code (Astrolabe) |
 | `aporinox/astrolabe-content` | private | Posts, pages and settings |
-| `aporinox/aporinox.github.io` (this one) | public | Deploy workflow and comments |
+| `aporinox/aporinox.github.io` (this one) | public | Build and deploy workflow and comments |
 
-The **Deploy to GitHub Pages** workflow:
+The **Build and deploy** workflow:
 
 1. checks out the code and the content side by side,
 2. builds the site with Astro,
 3. publishes the result to GitHub Pages and deletes the build artifact.
 
-Deploys are started from the private content repository, which also deletes the run records here afterwards.
-The content repository is read with a read-only deploy key. Nothing is committed here when the site is deployed.
+The **Publish** workflow in the private content repository starts it and also deletes the run records here afterwards.
+The content repository is read with a read-only key. Nothing is committed here when the site is deployed.
 
 ## Comments
 
@@ -31,4 +31,4 @@ Sign in with GitHub to leave a comment.
 ## Source
 
 The workflow is maintained in [`astrolabe`](https://github.com/aporinox/astrolabe) at
-`deploy/aporinox.github.io/deploy.yml` and copied here when it changes.
+`deploy/aporinox.github.io/build-deploy.yml` and copied here when it changes.
