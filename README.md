@@ -31,4 +31,4 @@ Sign in with GitHub to leave a comment.
 ## Source
 
 The workflow is maintained in [`astrolabe`](https://github.com/aporinox/astrolabe) at
-`deploy/aporinox.github.io/build-deploy.yml` and copied here when it changes.
+`workflows/aporinox.github.io/build-deploy.yml` and copied here when it changes.
